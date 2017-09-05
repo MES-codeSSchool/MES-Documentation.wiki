@@ -23,6 +23,6 @@
 Nesta primeira sprint, o objetivo do time é se familiarizar com o projeto e tomar conhecimento sobre o código. Para isso foram feitas issues de testes.
 
 
-|Issue|Tipo|Dupla|Status|
-|:---:|:--:|:---:|:----:|
-|[Configurar TravisCI](https://github.com/MES-codeSSchool/cs-server/issues/6)|**Backend**|1|**Doing**|
+|Issue|Tipo|Dupla|Status|PR|
+|:---:|:--:|:---:|:----:|:----:|
+|[Configurar TravisCI](https://github.com/MES-codeSSchool/cs-server/issues/6)|**Backend**|1|**Doing**|[PR 7](https://github.com/MES-codeSSchool/cs-server/pull/7)|
