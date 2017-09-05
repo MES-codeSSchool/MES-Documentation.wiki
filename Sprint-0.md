@@ -11,7 +11,7 @@
 ## 2 - Time
 
 |Dupla|Nome 1 | Nome 2|
-|:---:|:--:|
+|:----:|:----:|:-----:|
 | |**Scrum Master**|[@gabiras12](https://github.com/gabiras12)|
 |1|[@gabiras12](https://github.com/gabiras12)|[@arthurTemporim](https://github.com/arthurTemporim)|
 |2|[@affbedran](https://github.com/affbedran)|[@gustavonascimento](https://github.com/gustavonascimento)|
