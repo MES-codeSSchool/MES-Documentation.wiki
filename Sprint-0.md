@@ -27,3 +27,4 @@ Nesta primeira sprint, o objetivo do time é se familiarizar com o projeto e tom
 |:---:|:--:|:---:|:----:|:----:|
 |[Configurar TravisCI](https://github.com/MES-codeSSchool/cs-server/issues/6)|**Backend**|1|**Doing**|[PR 7](https://github.com/MES-codeSSchool/cs-server/pull/7)|
 |[Aumentar cobertura de código](https://github.com/MES-codeSSchool/cs-server/issues/1)|**Backend**|1,3|**Doing**|[PR 7](https://github.com/MES-codeSSchool/cs-server/pull/7)|
+|[Criação de testes](https://github.com/MES-codeSSchool/cs-front/issues/2)|**Frontend**|2|**Doing**|Não Houve|
