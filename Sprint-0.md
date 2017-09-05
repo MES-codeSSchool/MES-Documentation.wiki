@@ -1,0 +1,28 @@
+# Sprint 0
+## 1 - Informações básicas
+
+| | |
+|:--:|:--:|
+|**Número da sprint**|0|
+|**Data de início**|22/08/2017|
+|**Data de término**|05/09/2017|
+|**Duração**|14 dias|
+
+## 2 - Time
+
+|Dupla|Nome 1 | Nome 2|
+|:---:|:--:|
+| |**Scrum Master**|[@gabiras12](https://github.com/gabiras12)|
+|1|[@gabiras12](https://github.com/gabiras12)|[@arthurTemporim](https://github.com/arthurTemporim)|
+|2|[@affbedran](https://github.com/affbedran)|[@gustavonascimento](https://github.com/gustavonascimento)|
+|3|[@vinicinolivera](https://github.com/vinicinolivera)|[@egewarth](https://github.com/egewarth)|
+|4| X |[@alvesisaque](https://github.com/alvesisaque)|
+
+## 4 - Histórias
+
+Nesta primeira sprint, o objetivo do time é se familiarizar com o projeto e tomar conhecimento sobre o código. Para isso foram feitas issues de testes.
+
+
+|Issue|Tipo|Dupla|Status|
+|:---:|:--:|:---:|:----:|
+|[Configurar TravisCI](https://github.com/MES-codeSSchool/cs-server/issues/6)|**Backend**|1|**Doing**|
