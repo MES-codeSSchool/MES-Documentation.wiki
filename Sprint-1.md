@@ -11,7 +11,7 @@
 ## 2 - Time
 
 |Dupla|Nome 1 | Nome 2| Nome 3 |
-|:----:|:----:|:-----:|
+|:----:|:----:|:-----:|:------:|
 | |**Scrum Master**|[@arthurTemporim](https://github.com/arthurTemporim)|
 |1|[@gabiras12](https://github.com/gabiras12)|[@vinicinolivera](https://github.com/vinicinolivera)|[@arthurTemporim](https://github.com/arthurTemporim)|
 |2|[@alvesisaque](https://github.com/alvesisaque)|[@egewarth](https://github.com/egewarth)|-|
@@ -26,4 +26,4 @@ Nesta segunda sprint, o time pegou issues tanto do backend quanto do frontend do
 |Issue|Tipo|Duplas|Status|PR|
 |:---:|:--:|:---:|:----:|:----:|
 |[Suporte a Campos Configuráveis no Profile](https://github.com/MES-codeSSchool/cs-server/issues/10)|**Backend**|1|**Done**|[PR 12](https://github.com/MES-codeSSchool/cs-server/pull/12)|
-|[Criação de testes](https://github.com/MES-codeSSchool/cs-front/issues/2)|**Frontend**|2|**Done**|Não Houve|
+|[Criar Questões de Código](https://github.com/MES-codeSSchool/cs-front/issues/6)|**Frontend**|2|**Done**||
