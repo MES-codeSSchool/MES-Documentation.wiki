@@ -1,4 +1,3 @@
-# Sprint 0
 ## 1 - Informações básicas
 
 | | |
