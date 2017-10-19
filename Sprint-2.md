@@ -23,4 +23,4 @@ Nesta sprint o time permaneceu com mesmos integrantes dividos em Backend e Front
 |Issue|Tipo|Duplas|Status|PR|
 |:---:|:--:|:---:|:----:|:----:|
 |[Valicação de Campos Configuráveis](https://github.com/MES-codeSSchool/cs-server/issues/17)|**Backend**|1|**Done**|[PR 16](https://github.com/MES-codeSSchool/cs-server/pull/16)|
-|[Creating Question Sorting Pages](https://github.com/MES-codeSSchool/cs-front/issues/6)|**Frontend**|2|**Done**|[PR 5](https://github.com/lappis-unb/cs-front/pull/5)|
+|[Creating Question Sorting Pages](https://github.com/MES-codeSSchool/cs-front/issues/6)|**Frontend**|2|**Done**|Em andamento|
