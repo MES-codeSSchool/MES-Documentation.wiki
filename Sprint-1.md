@@ -16,6 +16,7 @@
 |2|[@alvesisaque](https://github.com/alvesisaque)|[@egewarth](https://github.com/egewarth)|-|
 |3|[@affbedran](https://github.com/affbedran)|-|-|
 |4|[@gustavonascimento](https://github.com/gustavonascimento)|[@alvesisaque](https://github.com/alvesisaque)|[@egewarth](https://github.com/egewarth)|
+
 ## 4 - Histórias
 
 Nesta segunda sprint, o time pegou issues tanto do backend quanto do frontend do codeschool.
@@ -23,5 +24,5 @@ Nesta segunda sprint, o time pegou issues tanto do backend quanto do frontend do
 
 |Issue|Tipo|Duplas|Status|PR|
 |:---:|:--:|:---:|:----:|:----:|
-|[Suporte a Campos Configuráveis no Profile](https://github.com/MES-codeSSchool/cs-server/issues/10)|**Backend**|1|**Done**|[PR 12](https://github.com/MES-codeSSchool/cs-server/pull/12)|
+|[Suporte a Campos Configuráveis no Profile](https://github.com/MES-codeSSchool/cs-server/issues/10)|**Backend**|1|**Done**|[PR 28](https://github.com/MES-codeSSchool/cs-server/pull/28)|
 |[Creating Question Sorting Pages](https://github.com/MES-codeSSchool/cs-front/issues/6)|**Frontend**|2|**Done**|[PR 5](https://github.com/lappis-unb/cs-front/pull/5)|
