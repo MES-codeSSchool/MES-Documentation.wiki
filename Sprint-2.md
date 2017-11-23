@@ -23,4 +23,6 @@ Nesta sprint o time permaneceu com mesmos integrantes dividos em Backend e Front
 |Issue|Tipo|Duplas|Status|PR|
 |:---:|:--:|:---:|:----:|:----:|
 |[Valicação de Campos Configuráveis](https://github.com/MES-codeSSchool/cs-server/issues/17)|**Backend**|1|**Done**|[PR 16](https://github.com/MES-codeSSchool/cs-server/pull/16)|
-|[Creating Question Sorting Pages](https://github.com/MES-codeSSchool/cs-front/issues/6)|**Frontend**|2|**Doing**|--|
+|[Criar os links para o Slug da questões](https://github.com/MES-codeSSchool/cs-front/issues/12)|**Frontend**|2|**Done**|[PR 15](https://github.com/MES-codeSSchool/cs-front/pull/15)|
+|[Corrigir os elementos de estilo](https://github.com/MES-codeSSchool/cs-front/issues/13)|**Frontend**|2|**Done**|[PR 16](https://github.com/MES-codeSSchool/cs-front/pull/16)|
+|[Converter MarkDown para string](https://github.com/MES-codeSSchool/cs-front/issues/10)|**Frontend**|2|**Done**|[PR 17](https://github.com/MES-codeSSchool/cs-front/pull/17)|
