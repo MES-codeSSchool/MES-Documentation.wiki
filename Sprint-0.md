@@ -13,9 +13,8 @@
 |:----:|:----:|:-----:|
 | |**Scrum Master**|[@gabiras12](https://github.com/gabiras12)|
 |1|[@gabiras12](https://github.com/gabiras12)|[@arthurTemporim](https://github.com/arthurTemporim)|
-|2|[@affbedran](https://github.com/affbedran)|[@gustavonascimento](https://github.com/gustavonascimento)|
+|2|[@gustavonascimento](https://github.com/gustavonascimento)|[@alvesisaque](https://github.com/alvesisaque)|
 |3|[@vinicinolivera](https://github.com/vinicinolivera)|[@egewarth](https://github.com/egewarth)|
-|4|[@gustavonascimento](https://github.com/gustavonascimento)|[@alvesisaque](https://github.com/alvesisaque)|
 
 ## 4 - Histórias
 
