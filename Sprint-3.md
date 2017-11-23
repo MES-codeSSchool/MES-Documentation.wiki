@@ -20,6 +20,8 @@
 
 Nesta sprint as equipes serão mescladas afim de rotacionar o conhecimento e ajudar na próxima fase do projeto, que consiste em fazer a integração do Front-end com o Back-end.
 
+Obs: Devido ao atraso do cliente para aceitar os pull requests, eles estão abertos para a master da organização. Assim que aceito o pull request pendente, será aberto um novo pull request para o repositório oficial do projeto.
+
 
 |Issue|Tipo|Duplas|Status|PR|
 |:---:|:--:|:---:|:----:|:----:|
