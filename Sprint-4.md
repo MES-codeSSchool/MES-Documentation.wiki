@@ -17,7 +17,7 @@
 
 ## 4 - Histórias
 
-Nesta Sprint o foco foi clean code e finalizar tudo que ficou incompleto durante o semestre.
+Nesta Sprint o foco foi em efetuar a integração do Backend com o Frontend e finalizar tudo que ficou incompleto durante o semestre.
 
 |Issue|Tipo|Duplas|Status|PR|
 |:---:|:--:|:---:|:----:|:----:|
