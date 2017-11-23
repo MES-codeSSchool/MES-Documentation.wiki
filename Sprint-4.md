@@ -3,8 +3,8 @@
 | | |
 |:--:|:--:|
 |**Número da sprint**|3|
-|**Data de início**|31/10/2017|
-|**Data de término**|14/10/2017|
+|**Data de início**||14/11/2017|
+|**Data de término**|05/12/2017|
 |**Duração**|15 dias|
 
 ## 2 - Time
@@ -12,13 +12,12 @@
 |Dupla|Nome 1 | Nome 2| Nome 3 |
 |:----:|:----:|:-----:|:------:|
 | |**Scrum Master**|[@arthurTemporim](https://github.com/arthurTemporim)|
-|1|[@gabiras12](https://github.com/gabiras12)|[@vinicinolivera](https://github.com/vinicinolivera)|[@arthurTemporim](https://github.com/arthurTemporim)|
-|2|[@gustavonascimento](https://github.com/gustavonascimento)|[@alvesisaque](https://github.com/alvesisaque)|[@egewarth](https://github.com/egewarth)|
+|1|[@gustavonascimento](https://github.com/gustavonascimento)|[@vinicinolivera](https://github.com/vinicinolivera)|[@arthurTemporim](https://github.com/arthurTemporim)|
+|2|[@gabiras12](https://github.com/gabiras12)|[@alvesisaque](https://github.com/alvesisaque)|[@egewarth](https://github.com/egewarth)|
 
 ## 4 - Histórias
 
-Nesta sprint as equipes serão mescladas afim de rotacionar o conhecimento e ajudar na próxima fase do projeto, que consiste em fazer a integração do Front-end com o Back-end.
-
+Nesta Sprint o foco foi clean code e finalizar tudo que ficou incompleto durante o semestre.
 
 |Issue|Tipo|Duplas|Status|PR|
 |:---:|:--:|:---:|:----:|:----:|
