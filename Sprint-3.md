@@ -4,7 +4,7 @@
 |:--:|:--:|
 |**Número da sprint**|3|
 |**Data de início**|31/10/2017|
-|**Data de término**|14/10/2017|
+|**Data de término**|14/11/2017|
 |**Duração**|15 dias|
 
 ## 2 - Time
@@ -13,7 +13,8 @@
 |:----:|:----:|:-----:|:------:|
 | |**Scrum Master**|[@arthurTemporim](https://github.com/arthurTemporim)|
 |1|[@gabiras12](https://github.com/gabiras12)|[@vinicinolivera](https://github.com/vinicinolivera)|[@arthurTemporim](https://github.com/arthurTemporim)|
-|2|[@gustavonascimento](https://github.com/gustavonascimento)|[@alvesisaque](https://github.com/alvesisaque)|[@egewarth](https://github.com/egewarth)|
+|2|[@alvesisaque](https://github.com/alvesisaque)|[@gustavonascimento](https://github.com/gustavonascimento)|[@gabiras12](https://github.com/gabiras12)|
+|3|[@alvesisaque](https://github.com/alvesisaque)|[@egewarth](https://github.com/egewarth)|[@gabiras12](https://github.com/gabiras12)|
 
 ## 4 - Histórias
 
@@ -22,5 +23,6 @@ Nesta sprint as equipes serão mescladas afim de rotacionar o conhecimento e aju
 
 |Issue|Tipo|Duplas|Status|PR|
 |:---:|:--:|:---:|:----:|:----:|
-|[---------------------](https://github.com/MES-codeSSchool/cs-server/issues/17)|**Backend**|1|**Done**|[-----](-)|
-|[---------------------](https://github.com/MES-codeSSchool/cs-front/issues/6)|**Frontend**|2|**Doing**|--|
+|[Validações em Campos Configuréveis](https://github.com/MES-codeSSchool/cs-server/issues/17)|**Backend**|1|**Done**|[PR 29](https://github.com/lappis-unb/cs-server/pull/29)|
+|[Integrar o editor de código. [ACE/BRACE]](https://github.com/MES-codeSSchool/cs-front/issues/3)|**Frontend**|2|**Done**|[ PR 21](https://github.com/MES-codeSSchool/cs-front/pull/21)|
+|[Clean Code](https://github.com/MES-codeSSchool/cs-front/issues/19)|**Frontend**|3|**Done**|[ PR 21](https://github.com/MES-codeSSchool/cs-front/pull/21)|
