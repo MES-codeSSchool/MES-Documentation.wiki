@@ -1,6 +1,6 @@
 # CodeSchool
 
-<p align="justify">&emsp;&emsp;O CodeSchool é uma plataforma de aprendizado de código virtual criado pelo Prof.Fábio Macedo Mendes, com o propósito de facilitar o aprendizado de código através de um sistema web.</p>
+<p align="justify">&emsp;&emsp;O CodeSchool é uma plataforma de aprendizado de código virtual criado pelo Prof. Fábio Macedo Mendes, com o propósito de facilitar o aprendizado de código através de um sistema web.</p>
 
 # Técnologias
 
