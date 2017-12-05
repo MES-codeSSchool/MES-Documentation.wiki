@@ -10,9 +10,10 @@ O CodeSchool é uma plataforma de aprendizado de código virtual criado pelo Pro
 
 
 # Organização
-Wiki mantida para organizar o grupo e documentar o trabalho realizado durante as sprints.
+Neste repositório é armazenado a documentação da equipe de MES (Manutenção e Evolução de Software). A documentação inspirada na metodologia Scrum foi dividida em sprints em que cada sprint possui datas, informações de issues finalizadas e detalhes da sprint.
 
 A organização do projeto foi dividida em duas frentes de trabalho sendo dois repositórios, um mantendo o projeto [Frontend](https://github.com/MES-codeSSchool/cs-front) na linguagem Elm e o outro com o [Backend](https://github.com/MES-codeSSchool/cs-server) feito em Python.  
+
 ## Repositórios
 
 [Backend](https://github.com/MES-codeSSchool/cs-server)
