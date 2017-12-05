@@ -5,7 +5,7 @@
 |**Número da sprint**|4|
 |**Data de início**|14/11/2017|
 |**Data de término**|05/12/2017|
-|**Duração**|15 dias|
+|**Duração**|21 dias|
 
 ## 2 - Time
 
